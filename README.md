@@ -18,7 +18,7 @@ Decimal input is parsed with full-string and range validation, then formatted us
 `src/base_convert.c` provides reusable parsing and output functions; tests cover valid and invalid input.
 
 ## Execution Instructions
-`gcc -std=c17 -Wall -Wextra -Werror src/base_convert.c -o convert && ./convert 42`; tests: `gcc -std=c17 -Wall -Wextra -Werror -DTESTING src/base_convert.c tests/test_convert.c -o test && ./test`.
+`gcc -std=c17 -Wall -Wextra -Werror src/base_convert.c -o convert && ./convert 42`; tests: `gcc -std=c17 -Wall -Wextra -Werror tests/test_convert.c -o test && ./test`.
 
 ## Circuit Diagram
 Not applicable: software utility.
